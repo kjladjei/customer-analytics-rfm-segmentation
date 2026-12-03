@@ -73,8 +73,11 @@ les clients moins dépensiers et moins fréquents.*
 ## Principaux résultats
 
 1. **Nettoyage des transactions** : environ 25 % des lignes sans `CustomerID` ont été écartées (l'analyse porte uniquement sur les clients identifiés). Les doublons ont été conservés car, sans colonne produit, deux lignes identiques peuvent correspondre à deux articles distincts au même prix sur une même facture. Le passage en valeur absolue des annulations (conservé par cohérence avec les fichiers de référence) gonfle le montant total d'environ **15 %**.
+
 2. **Exploration de la base clients** : la base nettoyée compte **4 372 clients** dans 37 pays (~22 000 factures, soit ~18 lignes par facture en moyenne). Le Royaume-Uni représente environ **90 % des clients** et un peu plus de **80 % du chiffre d'affaires**. La hausse de fin d'année (septembre–novembre 2011) est tirée par le nombre de clients actifs plutôt que par la dépense moyenne par client (stable entre 570 et 780). Décembre 2011 s'arrête au 9 du mois.
+
 3. **Indicateurs RFM** (au 9 décembre 2011) : la médiane de récence est de **49 jours**, celle de fréquence de **42 lignes** (avec quelques profils grossistes dépassant 1 000 lignes) et celle de montant autour de **680**. La fréquence (en lignes) et le montant sont fortement corrélés en rangs (Spearman ≈ 0,78). Environ **30 % des clients** n'ont passé qu'une seule commande.
+
 4. **Segmentation K-means** : un K-means univarié en 4 classes est appliqué sur chaque indicateur, puis converti en score global (0 à 8). En raison des valeurs extrêmes, près de 90 % des clients obtiennent un score de 0 en fréquence et ~99 % en montant : pour **88 % de la base**, le score RFM global se résume donc uniquement à la récence.
 
 ### Synthèse des segments
@@ -100,7 +103,7 @@ les clients moins dépensiers et moins fréquents.*
 - Les segments obtenus sont descriptifs : ils ne prédisent pas le comportement
   futur des clients et n'ont pas été validés sur une période distincte.
 
-Les résultats suggèrent que la récence distingue une grande partie des clients,
+Les résultats suggèrent que la Récence distingue une grande partie des clients;
 tandis qu'un petit groupe concentre une part importante des montants enregistrés.
 Avant d'utiliser ces segments pour décider d'actions commerciales, il faudrait
 recalculer les montants nets des retours, mesurer la fréquence par facture et
