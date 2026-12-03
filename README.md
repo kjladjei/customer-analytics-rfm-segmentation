@@ -1,6 +1,7 @@
 # Analyse client RFM
 
-Cette étude décrit les clients d’une boutique en ligne à partir de leur historique de transactions. Elle suit les étapes de nettoyage, d’exploration, de calcul des indicateurs RFM (récence, fréquence, montant), puis de segmentation par K-means.
+Cette étude décrit les clients d’une boutique en ligne à partir de leur historique de transactions. Elle suit les étapes de nettoyage,
+d’exploration, de calcul des indicateurs RFM (récence, fréquence, montant), puis de segmentation par K-means.
 
 ## Structure du dépôt
 
