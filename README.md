@@ -29,13 +29,10 @@ Utilisez Python 3.12 ou une version stable compatible avec pandas,
 matplotlib et scikit-learn. Python 3.16.0a2 est une version alpha et n'est pas
 recommandée pour ces dépendances.
 
-```powershell
-py -3.12 -m venv .venv
-.venv\Scripts\Activate.ps1
+```py -3.12 -m venv .venv
 python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-python analyse_client_rfm.py
-```
+python -m pip install -r requirements.txt```
+
 
 Le script lit `data/transaction_dataset.csv`, recrée les tables
 `customer_dataset.csv` et `user_dataset.csv`, puis exporte la segmentation dans
@@ -52,8 +49,7 @@ pas directement aux mois complets.
 
 ![Évolution mensuelle du chiffre d'affaires](figures/ca_mensuel.png)
 
-*La hausse de fin d'année est visible, mais les montants sont affectés par le
-traitement des annulations décrit dans les limites.*
+*Une hausse de l’activité est observée en fin d’année. Toutefois, les montants doivent être interprétés avec prudence en raison du traitement des annulations présenté dans la section « Méthode et limites*
 
 L'inertie relative diminue avec le nombre de classes, sans faire apparaître de
 coude net. Le choix de quatre classes reste un compromis exploratoire plutôt
@@ -103,8 +99,8 @@ les clients moins dépensiers et moins fréquents.*
 - Les segments obtenus sont descriptifs : ils ne prédisent pas le comportement
   futur des clients et n'ont pas été validés sur une période distincte.
 
-Les résultats suggèrent que la Récence distingue une grande partie des clients;
-tandis qu'un petit groupe concentre une part importante des montants enregistrés.
+Les résultats suggèrent que la récence permet de distinguer une grande partie 
+des clients, tandis qu’un petit groupe concentre une part importante des montants enregistrés.
 Avant d'utiliser ces segments pour décider d'actions commerciales, il faudrait
 recalculer les montants nets des retours, mesurer la fréquence par facture et
 évaluer la stabilité des segments sur une période ultérieure.
